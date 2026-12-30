@@ -30,10 +30,13 @@
 
 ---
 
-## 📘 *Full Stack Network Automation — The Complete Practical Guide*
+## 📘 Companion code for *Full Stack Network Automation*
 
-This repository is part of the companion resources for the book  
-**“Full Stack Network Automation”** — a fully tested, hands-on, real-world guide to Python, Paramiko, REST APIs, Ansible, Docker, GNS3, and Django-based ZTP workflows.
+This repository holds the code for **Chapters 3 to 6** of
+[*Full Stack Network Automation*](https://shahzadqadir.com/books/?utm_source=github&utm_medium=readme&utm_campaign=repo-connectivity)
+by Shahzad Qadir: Python basics, object-oriented code, and connecting to and configuring network devices with Paramiko.
+
+[Get the book](https://shahzadqadir.com/books/?utm_source=github&utm_medium=readme&utm_campaign=repo-connectivity)
 
 ----
 
